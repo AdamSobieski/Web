@@ -2,7 +2,7 @@ This is a staging area for innovation, discussion, and building consensus toward
 
 | Discussion Threads |
 |-------------------|
-| <br>[**MIME and Data Synchronization**](https://github.com/AdamSobieski/Web/discussions/13)<br>There are, as considered, two approaches to delivering data synchronization for multipart MIME messages, their parts, and their attachments: using metadata for multipart MIME and using a new header, `Content-Endpoint`, and a new parameter for the `Content-Disposition` header, `virtual`.<br><br> |
+| <br>[**MIME and Data Synchronization**](https://github.com/AdamSobieski/Web/discussions/13)<br>There are, as considered, two approaches to delivering data synchronization for multipart MIME messages, their parts, and their attachments: using metadata for multipart MIME or using a new header, `Content-Endpoint`, and a new parameter for the `Content-Disposition` header, `virtual`.<br><br> |
 | <br>[**The Representation of Computational Notebooks**](https://github.com/AdamSobieski/Web/discussions/12)<br>Computational notebooks can be represented using multiple bundled resources, as multiple message parts within multipart MIME messages or as multiple files within compressed archives.<br><br> |
 | <br>[**The Contextual Expansion of Hierarchical Data Structures**](https://github.com/AdamSobieski/Web/discussions/11)<br>For a context, one potentially including a user model, how might tree-like data structures be expanded?<br><br> |
 | <br>[**The Evaluation of Documents**](https://github.com/AdamSobieski/Web/discussions/10)<br>Techniques are presented for representing rules, requirements, and preferences with which to assess and evaluate HTML documents.<br><br> |
