@@ -2,7 +2,7 @@ This is a staging area for innovation, discussion, and building consensus toward
 
 | Discussion Threads |
 |-------------------|
-| <br>[**Compiling MIME into Binary Formats**](https://github.com/AdamSobieski/Web/discussions/16)<br>Multipart MIME data structures could be compiled into binary formats to enable the more efficient preparation for and subsequent serving of multiple interrelated resources, e.g., using HTTP/3.<br><br> |
+| <br>[**Compiling MIME into Binary Formats**](https://github.com/AdamSobieski/Web/discussions/16)<br>Multipart MIME data can be compiled into binary formats to enable the more efficient preparation for and subsequent serving of multiple interrelated resources, e.g., using HTTP/3.<br><br> |
 | <br>[**MIME and Templating**](https://github.com/AdamSobieski/Web/discussions/15)<br>Techniques are explored to enable the use of templates in multipart MIME data.<br><br> |
 | <br>[**The Computational Representation of Arguments**](https://github.com/AdamSobieski/Web/discussions/14)<br>Techniques are explored for utilizing and building upon the Argument Interchange Format model to further support evidence-based multimodal argumentation and reasoning.<br><br> |
 | <br>[**MIME and Data Synchronization**](https://github.com/AdamSobieski/Web/discussions/13)<br>There are, as considered, two approaches to delivering data synchronization for multipart MIME messages, their parts, and their attachments: using metadata for multipart MIME or using a new header, `Content-Endpoint`, and a new parameter for the `Content-Disposition` header, `virtual`.<br><br> |
