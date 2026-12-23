@@ -2,6 +2,7 @@ This is a staging area for innovation, discussion, and building consensus toward
 
 | Discussion Threads |
 |-------------------|
+| <br>[**MIME and Differencing**](https://github.com/AdamSobieski/Web/discussions/18)<br>Techniques are explored for differencing and patching multipart MIME resources.<br><br>|
 | <br>[**The Representation of Educational Assessment Items**](https://github.com/AdamSobieski/Web/discussions/17)<br>Techniques are explored for representing assessment items, i.e., classwork, homework, quiz, and exam items.<br><br>|
 | <br>[**Compiling MIME into Binary Formats**](https://github.com/AdamSobieski/Web/discussions/16)<br>Multipart MIME data can be compiled into binary formats to enable the more efficient preparation for and subsequent serving of multiple interrelated resources, e.g., using HTTP/3.<br><br> |
 | <br>[**MIME and Templating**](https://github.com/AdamSobieski/Web/discussions/15)<br>Techniques are explored to enable the use of templates in multipart MIME data.<br><br> |
