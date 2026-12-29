@@ -2,6 +2,7 @@ This is a staging area for innovation, discussion, and building consensus toward
 
 | Discussion Threads |
 |-------------------|
+| <br>[**MIME and Set Definitions**](https://github.com/AdamSobieski/Web/discussions/20)<br>Techniques are explored for using multipart MIME data to represent set definitions.<br><br>|
 | <br>[**MIME and Adaptation**](https://github.com/AdamSobieski/Web/discussions/19)<br>Techniques are explored for adapting multipart MIME data to modeled contexts and users.<br><br>|
 | <br>[**MIME and Patching**](https://github.com/AdamSobieski/Web/discussions/18)<br>Techniques are explored for representing differences between and patching multipart MIME resources.<br><br>|
 | <br>[**The Representation of Educational Assessment Items**](https://github.com/AdamSobieski/Web/discussions/17)<br>Techniques are explored for representing assessment items, i.e., classwork, homework, quiz, and exam items.<br><br>|
